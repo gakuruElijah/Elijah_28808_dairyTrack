@@ -48,7 +48,7 @@ Design, implement, secure, and deploy an end-to-end relational database and PL/S
 ## 5. Database Design (Phase II)
 The schema is normalized to **3NF** to eliminate update, insertion, and deletion anomalies while preserving strict referential integrity across 7 core tables (`SUPPLIERS`, `PRODUCTS`, `CUSTOMERS`, `SUBSCRIPTIONS`, `DAILY_INVENTORY`, `SALES_TRANSACTIONS`, `TRANSACTION_ITEMS`) plus governance tables (`HOLIDAYS`, `AUDIT_LOG`).
 
-https://github.com/gakuruElijah/Elijah_28808_dairyTrack/blob/57b6822daad3d26e5772ae9c7b1a6a605969cc3c/Phase%204/Design/dairytrack_erd.drawio.png
+Phase 4/Design/dairytrack_erd.drawio.png
 
 - **Normalization Proof (UNF $\rightarrow$ 3NF):** [`docs/design/normalization.md`](docs/design/normalization.md)
 - **Data Dictionary:** [`docs/design/data_dictionary.md`](docs/design/data_dictionary.md)
